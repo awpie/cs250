@@ -1,0 +1,6 @@
+Baylor: Edgecombe, 3, Sixers
+Duke: Flagg, 1, Mavericks
+Duke: Knueppel, 4, Hornets
+Rutgers: Harper, 2, Spurs
+Rutgers: Bailey, 5, Jazz
+Texas: Johnson, 6, Wizards
